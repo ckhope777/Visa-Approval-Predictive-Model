@@ -12,35 +12,35 @@ The visa approval process is often complex, time-consuming, and subjective. Easy
 
 ### Approach ###
 1. Data Understanding & Preprocessing:
- - Loaded and explored the dataset containing features like education, experience, job title, country of citizenship, etc.
- - Handled missing values, encoded categorical variables, and scaled numerical features.
+  - Loaded and explored the dataset containing features like education, experience, job title, country of citizenship, etc.
+  - Handled missing values, encoded categorical variables, and scaled numerical features.
 
 2. Exploratory Data Analysis (EDA):
- - Visualized the distribution of target and feature variables.
- - Identified correlations and patterns influencing visa status.
+  - Visualized the distribution of target and feature variables.
+  - Identified correlations and patterns influencing visa status.
 
 3. Feature Engineering:
- - Created new features like experience_to_education_ratio, total_required_experience, etc.
- - Used one-hot encoding for categorical variables.
+  - Created new features like experience_to_education_ratio, total_required_experience, etc.
+  - Used one-hot encoding for categorical variables.
 
 4. Model Building:
- - Trained multiple classification models including:
-   - Logistic Regression
-   - Decision Trees
-   - Random Forest
-   - XGBoost
- - Performed hyperparameter tuning using GridSearchCV.
+  - Trained multiple classification models including:
+    - Logistic Regression
+    - Decision Trees
+    - Random Forest
+    - XGBoost
+  - Performed hyperparameter tuning using GridSearchCV.
 
 5. Model Evaluation:
- - Used metrics like accuracy, precision, recall, F1-score, and ROC-AUC.
- - Selected the best-performing model based on cross-validation.
+  - Used metrics like accuracy, precision, recall, F1-score, and ROC-AUC.
+  - Selected the best-performing model based on cross-validation.
 
 6. Feature Importance:
- - Extracted and visualized the top features influencing visa approval (e.g., education level, job experience, region of employment).
+  - Extracted and visualized the top features influencing visa approval (e.g., education level, job experience, region of employment).
 
 7. Recommendation System:
- - Built a function to recommend whether a visa should be certified or denied for a given applicant profile.
- - Provided actionable feedback for denied cases (e.g., "Gain more experience," "Higher education required").
+  - Built a function to recommend whether a visa should be certified or denied for a given applicant profile.
+  - Provided actionable feedback for denied cases (e.g., "Gain more experience," "Higher education required").
 
 ### Key Features ###
  - Predictive Model: Accurately classifies visa applications into Certified or Denied.
