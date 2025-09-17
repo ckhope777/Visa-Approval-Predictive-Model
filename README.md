@@ -11,19 +11,19 @@ The visa approval process is often complex, time-consuming, and subjective. Easy
  - Provide recommendations to applicants to improve their profiles.
 
 ### Approach ###
-1. Data Understanding & Preprocessing:
+**1. Data Understanding & Preprocessing:**
   - Loaded and explored the dataset containing features like education, experience, job title, country of citizenship, etc.
   - Handled missing values, encoded categorical variables, and scaled numerical features.
 
-2. Exploratory Data Analysis (EDA):
+**2. Exploratory Data Analysis (EDA):**
   - Visualized the distribution of target and feature variables.
   - Identified correlations and patterns influencing visa status.
 
-3. Feature Engineering:
+**3. Feature Engineering:**
   - Created new features like experience_to_education_ratio, total_required_experience, etc.
   - Used one-hot encoding for categorical variables.
 
-4. Model Building:
+**4. Model Building:**
   - Trained multiple classification models including:
     - Logistic Regression
     - Decision Trees
@@ -31,14 +31,14 @@ The visa approval process is often complex, time-consuming, and subjective. Easy
     - XGBoost
   - Performed hyperparameter tuning using GridSearchCV.
 
-5. Model Evaluation:
+**5. Model Evaluation:**
   - Used metrics like accuracy, precision, recall, F1-score, and ROC-AUC.
   - Selected the best-performing model based on cross-validation.
 
-6. Feature Importance:
+**6. Feature Importance:**
   - Extracted and visualized the top features influencing visa approval (e.g., education level, job experience, region of employment).
 
-7. Recommendation System:
+**7. Recommendation System:**
   - Built a function to recommend whether a visa should be certified or denied for a given applicant profile.
   - Provided actionable feedback for denied cases (e.g., "Gain more experience," "Higher education required").
 
